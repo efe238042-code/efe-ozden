@@ -6,7 +6,12 @@
   "contact": "<p>Discord: kullanici<br>E-posta: ornek@mail.com</p>",
   "photo": "",
   "projects": [
-    { "t": "Örnek Proje", "d": "Projenin ne yaptığını bir iki cümleyle anlat.", "l": "", "i": "" }
+    {
+      "t": "Örnek Proje",
+      "d": "Projenin ne yaptığını bir iki cümleyle anlat.",
+      "l": "",
+      "i": ""
+    }
   ],
   "gallery": [],
   "files": [],
